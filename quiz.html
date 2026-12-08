@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<h1>Braille Recognition Quiz</h1>
+<section class="panel quiz">
+  <p>Which letter is this?</p>
+  <div id="qChar" class="bchar huge" aria-live="polite">⠁</div>
+  <div id="qOptions" class="options"></div>
+  <p id="qFeedback" aria-live="polite"></p>
+  <p>Score: <strong id="qScore">0</strong> / <strong id="qTotal">0</strong></p>
+  <button type="button" id="qNext" class="btn">Next Question</button>
+  <button type="button" id="qReset" class="btn small alt">Reset</button>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

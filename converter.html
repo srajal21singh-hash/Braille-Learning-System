@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Converter | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<h1>Text to Braille Converter</h1>
+<section class="panel">
+  <form id="convForm" novalidate>
+    <label for="convInput">Enter English text</label>
+    <textarea id="convInput" rows="3" placeholder="Type here, e.g. hello world"></textarea>
+    <p class="counter">Characters: <span id="convCount">0</span></p>
+  </form>
+  <h2>Braille Output</h2>
+  <p id="convOutput" class="output" aria-live="polite"></p>
+  <button type="button" id="copyBtn" class="btn small">Copy Braille</button>
+  <span id="copyMsg"></span>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

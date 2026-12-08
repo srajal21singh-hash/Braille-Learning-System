@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<h1>Resources &amp; XML Data</h1>
+<section>
+  <h2>Braille Tools Comparison</h2>
+  <div class="tablewrap"><table>
+    <caption>Common Braille learning tools</caption>
+    <thead><tr><th>Tool</th><th>Type</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Slate and Stylus</td><td>Manual writing</td><td>Portable note taking</td></tr>
+      <tr><td>Perkins Brailler</td><td>Mechanical</td><td>Classroom learning</td></tr>
+      <tr><td>Refreshable Display</td><td>Electronic</td><td>Computer access</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section>
+  <h2>Useful Tips</h2>
+  <ul>
+    <li>Practise 15 minutes daily.</li>
+    <li>Use light fingertip pressure.</li>
+    <li>Read left to right with both hands.</li>
+  </ul>
+</section>
+<section>
+  <h2>Contractions loaded from <code>braille.xml</code></h2>
+  <p>The data below is read from the XML file using the DOMParser and displayed with DOM manipulation.</p>
+  <button type="button" id="xmlBtn" class="btn">Load XML Data</button>
+  <p id="xmlStatus" aria-live="polite"></p>
+  <div class="tablewrap"><table id="xmlTable" hidden>
+    <caption>Data from braille.xml</caption>
+    <thead><tr><th>Character</th><th>Dots</th><th>Group</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

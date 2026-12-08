@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<section class="hero">
+  <h1>Learn Braille, One Dot at a Time</h1>
+  <p>An interactive system that teaches the six-dot Braille alphabet through practice, conversion and quizzes.</p>
+  <a class="btn" href="learn.html">Start Learning</a>
+</section>
+<section class="cards">
+  <article class="card"><h2>1. Learn</h2><p>Study every letter and its dot pattern in a clear table.</p><a href="learn.html">Open lessons</a></article>
+  <article class="card"><h2>2. Convert</h2><p>Type English text and see it as Braille instantly.</p><a href="converter.html">Open converter</a></article>
+  <article class="card"><h2>3. Test</h2><p>Recognise Braille letters in a score-based quiz.</p><a href="quiz.html">Take quiz</a></article>
+</section>
+<section>
+  <h2>About Braille</h2>
+  <p>Braille is a tactile writing system used by people who are blind or have low vision. It was created by Louis Braille in 1824. Each character is a <strong>cell</strong> of six dots arranged in two columns of three.</p>
+  <figure class="cellfig">
+    <div class="cell big" aria-hidden="true"><span class="d on">1</span><span class="d">4</span><span class="d on">2</span><span class="d">5</span><span class="d">3</span><span class="d">6</span></div>
+    <figcaption>Dot positions 1–6 (shown: letter “b” = dots 1 and 2).</figcaption>
+  </figure>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

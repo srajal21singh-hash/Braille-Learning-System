@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<h1>Learn the Braille Alphabet</h1>
+<p>Click dots below to build a cell. The matching letter appears automatically.</p>
+<section class="flex2">
+  <div class="panel">
+    <h2>Dot Builder</h2>
+    <div id="builder" class="cell big" role="group" aria-label="Braille cell builder"></div>
+    <p class="result">Letter: <strong id="builderResult">–</strong> <span id="builderChar" class="bchar"></span></p>
+    <button type="button" id="builderClear" class="btn small">Clear</button>
+  </div>
+  <div class="panel">
+    <h2>Lesson Steps</h2>
+    <ol>
+      <li>Learn the six dot positions.</li>
+      <li>Memorise a–j (dots 1, 2, 4, 5 only).</li>
+      <li>Add dot 3 for k–t.</li>
+      <li>Add dots 3 and 6 for u–z (except w).</li>
+      <li>Practise in the quiz.</li>
+    </ol>
+  </div>
+</section>
+<section>
+  <h2>Alphabet Chart</h2>
+  <div class="tablewrap"><table id="alphaTable">
+    <caption>English letters with their Braille symbol and dots</caption>
+    <thead><tr><th scope="col">Letter</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

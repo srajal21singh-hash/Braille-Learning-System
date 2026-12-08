@@ -1,2 +1,2 @@
-# Braille-Learning-System
-New way to learn understand, communicate and teach braille learning system to someone needed.
+# BrailleLearn – Braille Learning System
+Pages: index, learn, converter, quiz, resources, contact. Open `index.html` (use Live Server for the XML demo).

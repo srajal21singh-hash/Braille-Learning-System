@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | BrailleLearn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="brand">⠃⠗⠇ BrailleLearn</div>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="learn.html">Learn</a></li>
+      <li><a href="converter.html">Converter</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="themeBtn" type="button">High Contrast</button>
+</header>
+<main id="main">
+
+<h1>Register / Contact</h1>
+<section class="panel">
+  <form id="contactForm" novalidate>
+    <div class="field"><label for="name">Full Name</label><input type="text" id="name" name="name"><small class="err"></small></div>
+    <div class="field"><label for="email">Email</label><input type="email" id="email" name="email"><small class="err"></small></div>
+    <div class="field"><label for="age">Age</label><input type="number" id="age" name="age" min="5" max="100"><small class="err"></small></div>
+    <div class="field"><label for="level">Level</label>
+      <select id="level" name="level"><option value="">-- Select --</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select><small class="err"></small></div>
+    <fieldset class="field"><legend>Preferred Format</legend>
+      <label><input type="radio" name="fmt" value="online"> Online</label>
+      <label><input type="radio" name="fmt" value="print"> Printed</label><small class="err"></small></fieldset>
+    <div class="field"><label for="msg">Message</label><textarea id="msg" name="msg" rows="4"></textarea><small class="err"></small></div>
+    <button type="submit" class="btn">Submit</button>
+  </form>
+  <p id="formOk" class="ok" hidden></p>
+</section>
+</main>
+<footer><p>&copy; 2026 BrailleLearn – College Web Project. Made for accessible learning.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
